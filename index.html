@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  
+</head>
+
+<body>
+ 
+  <header>
+    <div class="logo">
+      <img src="images/image.png" class="logo" alt="log0">
+     <img src="images/image copy .png" class="photo" alt="photo">
+     
+    </div>
+
+    <h1>Baburam Bista</h1>
+    <h2>I'm a Full Stack Web</h2>
+    <h2>Developer</h2>
+
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+      
+  
+
+  </header>
+
+ 
+  <main class="main">
+<canvas id="canvas"></canvas>
+
+    <section id="about" class="hidden">
+      <h2>About Me</h2>
+      <p>Hi! I'm <strong>Baburam Bista</strong>, a passionate and dedicated web developer with a focus on building responsive, 
+        user-friendly, and impactful digital experiences. I specialize in <strong>front-end development using React</strong> 
+        and <strong>back-end development using Java Spring Boot.</strong></p>
+    </section>
+
+
+    <section id="skills" class="hidden">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li class="listt">HTML</li>
+        <li class="listt">CSS</li>
+        <li class="listt">JavaScript</li>
+        <li class="listt">JAVA</li>
+        <li class="listt">Python</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="hidden">
+      <h2>Projects</h2>
+      <div class="project-cards">
+        <div class="card"> <h2>Project 1</h2><img src="images/crypto.png" alt="photo1"></div>
+        <div class="card">  <h2>Project 2</h2><img src="images/food.png" alt=""></div>
+        <div class="card">  <h2>Project 3</h2><img src="images/normal.png" alt=""></div>
+      </div>
+    </section>
+
+<section id="contact" class="hidden">
+  <h2>Contact</h2>
+  <a href="#"><span>📧</span> baburamadmin@gmail.com</a>
+  <p><span>📞</span> 9860666666</p>
+  <p id="location">📍 Fetching location...</p>
+</section>
+
+
+
+  </main>
+
+  <footer>© 2025 Baburam Bista</footer>
+
+  <script src="script.js"></script>
+  <script src="canvas.js"></script>
+</body>
+</html>
